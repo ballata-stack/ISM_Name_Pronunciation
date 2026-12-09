@@ -21,7 +21,7 @@ main{margin-block:26px 1.6rem}
 .hero{isolation:isolate;position:relative;overflow:hidden;border-radius:1.45rem;background:linear-gradient(108deg,#103e30 0%,#104331 57%,#164f38 100%);color:white;min-height:205px;display:flex;align-items:center;padding:32px 42px}
 .hero-text{z-index:1;width:63%}
 .hero h1,.page-title{font-family:"Baskervville",Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.046em;margin:0;font-size:clamp(2.9rem,5.2vw,4.45rem);line-height:1.02}
-.hero h1 em{display:block;color:#f1ce7a;font-weight:400}
+.hero h1 span{display:block;color:#f1ce7a;font:inherit}
 .hero canvas{position:absolute;right:0;top:0;width:43%;height:100%;z-index:0}
 .context{display:flex;align-items:center;gap:9px;margin:22px 1px 14px;color:var(--muted);font-size:.9rem;min-height:22px;flex-wrap:wrap}
 .context strong{font-weight:650;color:var(--forest)}
