@@ -285,7 +285,7 @@ main{max-width:34rem;margin:12vh auto;padding:1.5rem}section{padding:1.75rem;bac
 p{color:#485d51}button,a{display:inline-block;font:600 1rem/1.4 system-ui;color:white;background:#124e39;padding:.72rem 1rem;border:0;border-radius:8px;cursor:pointer;text-decoration:none}
 button:focus-visible,a:focus-visible{outline:3px solid #a57213;outline-offset:4px}[hidden]{display:none!important}
 </style></head><body data-origin="<?= formOrigin ?>" data-state="<?= state ?>"><main><section>
-<div class="brand">International School Manila</div><h1>Name Pronunciation and Spelling</h1>
+<div class="brand">International School Manila</div><h1>Diploma Name Spelling and Pronunciation</h1>
 <p id="message" role="status">Connecting your school account…</p>
 <button type="button" id="launch" hidden>Open my form</button><a id="home" target="_top" rel="noreferrer" hidden>Go to student sign-in</a>
 </section></main><script>
