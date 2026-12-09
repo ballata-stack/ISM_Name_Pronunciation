@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123f30"><meta name="description" content="Check the spelling of your full name and record its pronunciation for International School Manila."><title>Name Pronunciation and Spelling</title><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="wrap nav"><div class="brand"><span class="monogram" aria-label="ISM">ISM</span><span class="schoolname">International School Manila</span></div><nav class="navlinks" aria-label="Site navigation"><span class="portal-label">Student portal</span></nav></div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="hero-title"><div class="hero-text"><h1 id="hero-title">Name Pronunciation <em>and Spelling</em></h1></div><canvas id="hero-art" aria-hidden="true"></canvas></section>
+<div class="context" id="context" role="status"><canvas class="ico" data-icon="person" aria-hidden="true"></canvas><strong id="account-label">ISM Google account</strong><span class="separate" aria-hidden="true"></span><span id="account-detail">School sign-in</span></div>
+<section id="sign-in" class="notice-box" hidden>
+<h2>Sign in with your ISM account</h2>
+<p class="quiet" id="sign-in-message">Use the school Google email on your roster.</p>
+<div class="buttons"><button type="button" id="school-login" class="btn primary" disabled>Continue with Google</button></div>
+</section>
+<section id="access" class="notice-box" hidden><h2 id="access-title" tabindex="-1"></h2><p id="access-message" class="quiet"></p><div class="buttons"><button type="button" class="btn ghost" id="try-load">Try again</button><button type="button" id="change-account" class="text-button">Return to sign-in</button></div></section>
+<form id="entry-form" novalidate hidden>
+<div class="cards">
+<section class="card" aria-labelledby="spelling-heading">
+<div class="card-heading"><span class="tile"><canvas class="ico" data-icon="card" aria-hidden="true"></canvas></span><h2 id="spelling-heading" tabindex="-1">Check your name</h2></div>
+<dl class="roster-display"><dt>Full name on the roster</dt><dd id="full-name"></dd></dl>
+<fieldset><legend>Is your full name spelled correctly?</legend>
+<label class="choice"><input type="radio" name="spelling" value="correct" required> <span>Yes, my name is spelled correctly.</span></label>
+<label class="choice"><input type="radio" name="spelling" value="correction"> <span>No, I need to correct the spelling.</span></label></fieldset>
+<div id="correction-box" class="correction" hidden><label class="field" for="corrected">Correct spelling of your full name</label><input id="corrected" type="text" maxlength="180" autocomplete="off" placeholder="Enter your full name, including any accents"></div>
+<div class="error" id="name-error" role="alert"></div></section>
+<section class="card" aria-labelledby="record-heading">
+<div class="card-heading"><span class="tile gold"><canvas class="ico" data-icon="mic" aria-hidden="true"></canvas></span><h2 id="record-heading">Record your name</h2></div>
+<p class="card-intro">Say your full name at your usual pace. You can listen and try again before submitting.</p>
+<div class="mic-panel" id="mic-panel"><div class="mic-status"><span class="state"><canvas class="ico" data-icon="sound" aria-hidden="true"></canvas><span id="mic-state" role="status">Ready to record</span></span><time id="timer" aria-label="Recording time">0:00 / 0:30</time></div><canvas id="wave" class="wave" aria-hidden="true"></canvas><audio id="player" class="audio" preload="metadata" controls hidden aria-label="Listen to your pronunciation"></audio></div>
+<div class="buttons record-buttons"><button type="button" class="btn ghost" id="record"><canvas id="record-icon" class="ico" data-icon="mic" aria-hidden="true"></canvas><span id="record-label">Record my name</span></button><button type="button" class="text-button" id="cancel-mic" hidden>Cancel microphone request</button><button type="button" class="text-button" id="listen-stored" hidden>Listen to saved audio</button></div>
+<button id="save-local" type="button" class="text-button" hidden>Download a copy of this WAV</button>
+<p class="error" id="record-error" role="alert"></p>
+<details class="audio-help" id="audio-help"><summary>Other recording options</summary><p>Have a recording already? Choose a clip of your full name that is 30 seconds or shorter.</p><button type="button" class="text-button" id="choose-file">Choose an audio file</button><input type="file" id="audio-file" accept="audio/*,.m4a,.wav,.mp3,.ogg,.webm" hidden></details>
+
+</section></div>
+<div class="submitbar"><div class="submit-note"><canvas class="ico" data-icon="lock" aria-hidden="true"></canvas><span id="privacy-note">Your entry and recording go to your teacher.</span></div><button id="submit-form" class="btn primary" type="submit"><canvas class="ico" data-icon="check" aria-hidden="true"></canvas><span id="submit-label">Submit my entry</span></button></div>
+<p class="error inline-notice" id="save-error" role="alert"></p><button type="button" id="restart-sign-in" class="text-button" hidden>Return to sign-in</button></form>
+<section class="notice-box" id="receipt" hidden><div class="card-heading"><span class="tile"><canvas class="ico" data-icon="check" aria-hidden="true"></canvas></span><h2 id="receipt-heading" tabindex="-1"></h2></div><p id="receipt-copy"></p><p class="hint" id="receipt-time"></p><div class="buttons"><button type="button" id="edit" class="btn ghost">Review my entry</button><button type="button" id="download-own" class="text-button">Download my recording (.wav)</button></div><p class="error" id="receipt-error" role="alert"></p></section>
+<footer class="foot"><span>Name Pronunciation and Spelling</span><span>International School Manila</span></footer>
+</main><script defer src="/shared.js"></script>
+<script defer src="/recorder.js"></script>
+<script defer src="/connection.js"></script>
+<script defer src="/form.js"></script></body></html>
